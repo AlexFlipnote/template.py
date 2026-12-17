@@ -26,4 +26,4 @@ It also allows for easy integration with CI/CD pipelines and can be used across 
 | --- | --- |
 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | Linter |
 | [astral-sh/uv](https://github.com/astral-sh/uv) | Package and project manager |
-| [microsoft/pyright](https://github.com/microsoft/pyright) | Type checker |
+| [astral-sh/ty](https://github.com/astral-sh/ty) | Type checker |
